@@ -1,0 +1,23 @@
+name: class10_ncert_qa
+description: Class 10 NCERT question and answer app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_cached_pdfview: ^0.4.3
+  http: ^1.4.0
+  path_provider: ^2.1.5
+  photo_view: ^0.15.0
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
