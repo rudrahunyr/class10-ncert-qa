@@ -233,7 +233,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
 class ChapterListScreen extends StatelessWidget {
   final String title;
-  final List dynamic chapters;
+  final List<dynamic> chapters;
 
   const ChapterListScreen(
       {super.key, required this.title, required this.chapters});
