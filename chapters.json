@@ -1,0 +1,54 @@
+{
+  "last_updated": "2026-12-19",
+  "subjects": [
+    {
+      "id": "maths",
+      "name": "गणित",
+      "icon": "calculate",
+      "color": "#1E88E5",
+      "chaptersCount": 14
+    },
+    {
+      "id": "science",
+      "name": "विज्ञान",
+      "icon": "science",
+      "color": "#4CAF50",
+      "chaptersCount": 13,
+      "chapters": [
+        {
+          "number": 1,
+          "title": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+          "pdfUrl": "https://github.com/rudrahunyr/class10-ncert-qa/releases/download/sample/class10_science_ch1_qa.pdf"
+        }
+      ]
+    },
+    {
+      "id": "social_science",
+      "name": "सामाजिक विज्ञान",
+      "icon": "public",
+      "color": "#FB8C00",
+      "chaptersCount": 20
+    },
+    {
+      "id": "hindi",
+      "name": "हिंदी",
+      "icon": "menu_book",
+      "color": "#E53935",
+      "chaptersCount": 17
+    },
+    {
+      "id": "english",
+      "name": "अंग्रेज़ी",
+      "icon": "language",
+      "color": "#8E24AA",
+      "chaptersCount": 11
+    },
+    {
+      "id": "sanskrit",
+      "name": "संस्कृत",
+      "icon": "auto_stories",
+      "color": "#00838F",
+      "chaptersCount": 12
+    }
+  ]
+}
